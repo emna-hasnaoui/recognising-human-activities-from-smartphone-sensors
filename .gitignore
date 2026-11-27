@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+ENV/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Fichiers de distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environnement et secrets
+.env
